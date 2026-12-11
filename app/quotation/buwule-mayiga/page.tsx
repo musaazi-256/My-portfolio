@@ -117,7 +117,7 @@ export default async function BuwuleMayigaQuotationPage({ searchParams }: { sear
             </div>
             <div>
               <h3>What the total covers</h3>
-              <p>Design, development and deployment of the firm’s website and CMS (UGX 1,500,000, including 2 months of Figma at US$20/month), and 12 months of Vercel Pro hosting at US$20/month.</p>
+              <p>Design, development and deployment of the firm’s website and CMS (UGX 1,500,000), and 12 months of Vercel Pro hosting at US$20/month.</p>
               <p>USD amounts are converted at UGX {number(USD_RATE)} per US$1.</p>
               <p>Supabase is optional: Vercel can serve as its replacement.</p>
             </div>
@@ -138,7 +138,6 @@ export default async function BuwuleMayigaQuotationPage({ searchParams }: { sear
 
         <Section id="hosting" title="Hosting & subscriptions" narrative>
           <dl className="quotation-timeline">
-            <div><dt>Figma</dt><dd><strong>US$20 / month × 2 months</strong> — design platform used for the interface system and page designs. Included in the design &amp; development fee.</dd></div>
             <div><dt>Vercel Pro</dt><dd><strong>US$20 / month × 12 months</strong> — hosting for the website and CMS, with global CDN, SSL and automatic deployments.</dd></div>
             <div><dt>Supabase Pro</dt><dd><strong>US$25 / month × 12 months (optional)</strong> — managed database and authentication. Not required: Vercel can be used in its place.</dd></div>
           </dl>

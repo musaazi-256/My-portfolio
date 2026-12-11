@@ -58,13 +58,8 @@ export type QuoteLine = {
 export const labour: QuoteLine[] = [
   {
     item: 'UX/UI design & interface design system',
-    note: 'Brand-aligned Interface system v1.1, page designs for the public site and CMS, brand intro and refinements',
-    qty: 1, unit: 'lot', rate: 400000,
-  },
-  {
-    item: 'Figma Professional subscription (design platform)',
-    note: '2 months at US$20 per month, used for the design work',
-    qty: 2, unit: 'month', rate: 20 * USD_RATE, usd: 20,
+    note: 'Brand-aligned Interface system v1.1, page designs for the public site and CMS in Figma, brand intro and refinements',
+    qty: 1, unit: 'lot', rate: 560000,
   },
   {
     item: 'Public website development',
@@ -196,7 +191,7 @@ export const deliverables = [
 export const assumptions = [
   'This quotation reflects the agreed project amount of UGX 2,500,000.',
   `USD subscriptions are converted at a planning rate of UGX ${number(USD_RATE)} per US$1. Large exchange-rate movements at the time of payment may change the hosting amount.`,
-  'Subscriptions are billed by Vercel, Figma and Supabase in US dollars and renew after 12 months; renewals are quoted separately.',
+  'Subscriptions are billed by Vercel and Supabase in US dollars and renew after 12 months; renewals are quoted separately.',
   'The Supabase database subscription is optional and is not included in the total.',
   'Website content (text, photos, articles, portraits) is supplied and approved by the firm.',
   'Domain-name renewal, business email hosting, photography and new content writing are excluded.',
