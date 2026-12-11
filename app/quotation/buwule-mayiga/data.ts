@@ -72,8 +72,8 @@ export const labour: QuoteLine[] = [
     qty: 1, unit: 'lot', rate: 300000,
   },
   {
-    item: 'Deployment, domain, SEO & quality assurance',
-    note: 'Vercel set-up, buwuleandmayiga.com domain & SSL, SEO, security and accessibility checks, automated tests',
+    item: 'Deployment, SEO & quality assurance',
+    note: 'Vercel set-up, connecting the firm’s existing buwuleandmayiga.com domain with SSL, SEO, security and accessibility checks, automated tests',
     qty: 1, unit: 'lot', rate: 190000,
   },
 ]
@@ -165,7 +165,7 @@ export const scope = [
   {
     title: 'Deployment, SEO & quality',
     items: [
-      'Deployed on Vercel with the buwuleandmayiga.com domain and SSL',
+      'Deployed on Vercel and connected to the firm’s existing buwuleandmayiga.com domain, with SSL',
       'Search engine optimisation: canonical www URLs, sitemap, structured data and Search Console set-up',
       'Security hardening and review, performance and accessibility audits',
       '70 unit/integration and 39 end-to-end automated tests; continuous integration',
@@ -188,6 +188,6 @@ export const assumptions = [
   'Subscriptions are billed by Vercel and Supabase in US dollars and renew after 12 months; renewals are quoted separately.',
   'The Supabase database subscription is optional and is not included in the total.',
   'Website content (text, photos, articles, portraits) is supplied and approved by the firm.',
-  'Domain-name renewal, business email hosting, photography and new content writing are excluded.',
+  'The buwuleandmayiga.com domain is already owned by the firm; domain renewal, business email hosting, photography and new content writing are excluded.',
   'Major new features after handover are quoted separately.',
 ]
