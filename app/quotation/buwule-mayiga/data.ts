@@ -85,11 +85,6 @@ export const hosting: QuoteLine[] = [
     note: '12 months at US$20 per month (US$240), live website and CMS',
     qty: 12, unit: 'month', rate: 20 * USD_RATE, usd: 20,
   },
-  {
-    item: 'Card payment & foreign-exchange charges',
-    note: 'Bank charges for paying the USD subscription from Uganda',
-    qty: 1, unit: 'lot', rate: 40000,
-  },
 ]
 
 /** Optional — not included in the total. */
@@ -189,7 +184,6 @@ export const deliverables = [
 ]
 
 export const assumptions = [
-  'This quotation reflects the agreed project amount of UGX 2,500,000.',
   `USD subscriptions are converted at a planning rate of UGX ${number(USD_RATE)} per US$1. Large exchange-rate movements at the time of payment may change the hosting amount.`,
   'Subscriptions are billed by Vercel and Supabase in US dollars and renew after 12 months; renewals are quoted separately.',
   'The Supabase database subscription is optional and is not included in the total.',
