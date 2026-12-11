@@ -1,0 +1,34 @@
+
+/* Buwule & Mayiga brand details */
+.quote-doc.bm-quote { font-family: var(--font-bm-inter), Inter, system-ui, sans-serif; color: #124067; background: #EEF3F7; }
+.quote-doc.bm-quote .quotation-sheet { border-top-color: #A40B3A; }
+.quote-doc.bm-quote .quotation-header { border-bottom-color: #124067; }
+.quote-doc.bm-quote .quotation-section > h2 { color: #124067; border-bottom-color: #E2E8F0; }
+.quote-doc.bm-quote .quotation-section p, .quote-doc.bm-quote .quotation-section li { color: #526477; }
+.quote-doc.bm-quote .quotation-label { color: #486780; }
+.quote-doc.bm-quote .bm-client-id { display: flex; gap: 14px; align-items: flex-start; }
+.quote-doc.bm-quote .bm-client-id img { width: 48px; height: 48px; border-radius: 6px; flex-shrink: 0; }
+.quote-doc.bm-quote .bm-client-id p { line-height: 1.6; }
+.quote-doc.bm-quote .quotation-items .bm-group-row th,
+.quote-doc.bm-quote .quotation-items .bm-group-row td { background: #EEF3F7; color: #124067; font-size: 11px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid #E2E8F0; text-align: left; }
+.quote-doc.bm-quote .quotation-items .bm-group-row td { text-align: right; }
+.quote-doc.bm-quote .bm-optional { margin-top: 22px; padding: 16px 18px; border: 1px dashed #486780; border-radius: 8px; background: #F8FAFC; }
+.quote-doc.bm-quote .bm-optional h3 { color: #486780; text-transform: uppercase; letter-spacing: .6px; font-size: 11px; margin-bottom: 10px; }
+.quote-doc.bm-quote .bm-optional .quotation-items th { background: #486780; }
+.quote-doc.bm-quote .bm-optional p { margin-top: 10px; font-size: 12px; }
+.quote-doc.bm-quote .quotation-footer em { font-style: normal; color: #A40B3A; }
+@media screen and (max-width: 700px) {
+  .quote-doc.bm-quote .quotation-items .bm-group-row { grid-template-columns: 1fr auto; padding: 10px 12px; background: #EEF3F7; border-color: #E2E8F0; }
+  .quote-doc.bm-quote .quotation-items .bm-group-row th, .quote-doc.bm-quote .quotation-items .bm-group-row td { padding: 0; border: 0; }
+  .quote-doc.bm-quote .quotation-items .bm-group-row td::before { content: none; }
+  .quote-doc.bm-quote .bm-optional { padding: 12px; }
+}
+@media print {
+  .quote-doc.bm-quote { background: white !important; }
+  .quote-doc.bm-quote .quotation-items .bm-group-row th, .quote-doc.bm-quote .quotation-items .bm-group-row td { font-size: 9px; padding: 6px 8px; }
+  .quote-doc.bm-quote .bm-optional { break-inside: avoid; padding: 10px 12px; margin-top: 14px; }
+  .quote-doc.bm-quote .bm-optional p { font-size: 9px; }
+  .quote-doc.bm-quote .bm-client-id img { width: 36px; height: 36px; }
+  .quote-doc.bm-quote .item-note { font-size: 8px; }
+}
+.quote-doc.bm-quote .bm-subhead { margin-top: 16px; }

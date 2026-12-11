@@ -1,0 +1,206 @@
+/* Buwule & Mayiga quotation: firm-branded layout (navy #124067, burgundy #A40B3A, Inter), scoped to this route. */
+.quote-doc.bm-quote .quotation-download { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; padding: 14px 18px; border-radius: 8px; background: #A40B3A; color: white; font-size: 14px; font-weight: 700; }
+.quote-doc.bm-quote .quotation-download:hover { background: #880A30; }
+.quote-doc.bm-quote .quotation-download:focus-visible { outline: 2px solid #A40B3A; outline-offset: 4px; }
+.quote-doc.bm-quote .quotation-download span { font-size: 12px; font-weight: 400; }
+.quote-doc.bm-quote { background: #ededed; min-height: 100vh; padding-bottom: 48px; }
+.quote-doc.bm-quote .quotation-sheet { max-width: 1000px; margin: 32px auto 0; padding: 52px 56px 28px; background: white; border-top: 5px solid var(--quote-brand, #A40B3A); box-shadow: 0 6px 30px #1240670a; }
+.quote-doc.bm-quote .quotation-header { display: flex; justify-content: space-between; gap: 32px; padding-bottom: 28px; border-bottom: 2px solid #124067; }
+.quote-doc.bm-quote .quotation-wordmark { display: inline-block; font-size: 36px; font-weight: 900; letter-spacing: -2px; margin-bottom: 10px; }
+.quote-doc.bm-quote .quotation-wordmark span { color: var(--quote-brand, #A40B3A); }
+.quote-doc.bm-quote .quotation-header p { font-size: 12px; line-height: 1.7; color: #626366; }
+.quote-doc.bm-quote .quotation-reference { min-width: 250px; text-align: right; }
+.quote-doc.bm-quote h1 { font-size: 32px; font-weight: 800; letter-spacing: -.8px; }
+.quote-doc.bm-quote .reference-number { font-weight: 700; color: #124067 !important; margin: 4px 0 14px; }
+.quote-doc.bm-quote .quotation-reference dl > div { display: flex; justify-content: space-between; gap: 20px; font-size: 12px; line-height: 1.9; }
+.quote-doc.bm-quote dt { color: #66686a; }
+.quote-doc.bm-quote .quotation-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding: 26px 0; }
+.quote-doc.bm-quote .quotation-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1.5px; color: #737579; margin-bottom: 8px; font-weight: 700; }
+.quote-doc.bm-quote .quotation-parties h2 { font-size: 15px; font-weight: 700; margin-bottom: 5px; }
+.quote-doc.bm-quote .quotation-parties p:not(.quotation-label) { font-size: 12px; color: #626366; }
+.quote-doc.bm-quote .quotation-section { margin-top: 26px; scroll-margin-top: 210px; }
+.quote-doc.bm-quote .quotation-section > h2 { font-size: 15px; font-weight: 800; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 1px solid #dedfe0; }
+.quote-doc.bm-quote .quotation-section p, .quote-doc.bm-quote .quotation-section li { font-size: 13px; line-height: 1.7; color: #55575a; }
+.quote-doc.bm-quote .quotation-section h3 { font-size: 12px; font-weight: 750; margin-bottom: 6px; }
+.quote-doc.bm-quote .quotation-section ul { list-style: disc; padding-left: 18px; }
+.quote-doc.bm-quote .quotation-table-scroll { overflow-x: auto; }
+.quote-doc.bm-quote .quotation-items { width: 100%; border-collapse: collapse; font-size: 13px; }
+.quote-doc.bm-quote .quotation-items th { background: #124067; color: white; text-align: left; font-size: 10px; letter-spacing: .5px; padding: 12px; font-weight: 600; }
+.quote-doc.bm-quote .quotation-items td { padding: 13px 12px; border-bottom: 1px solid #e5e5e5; }
+.quote-doc.bm-quote .quotation-items th:not(:first-child), .quote-doc.bm-quote .quotation-items td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.quote-doc.bm-quote .quotation-items th:first-child { width: 56%; }
+.quote-doc.bm-quote .item-note { display: block; font-size: 11px; color: #707174; margin-top: 3px; font-weight: 400; }
+.quote-doc.bm-quote .quotation-totals { display: flex; justify-content: flex-end; margin-top: 16px; }
+.quote-doc.bm-quote .quotation-totals dl { width: 380px; max-width: 100%; }
+.quote-doc.bm-quote .quotation-totals dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 7px 12px; font-size: 12px; }
+.quote-doc.bm-quote .quotation-totals dd { font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.quote-doc.bm-quote .quotation-totals .grand-total { margin-top: 8px; background: #124067; color: white; border-left: 4px solid var(--quote-brand, #A40B3A); padding: 14px 12px; font-size: 17px; font-weight: 750; }
+.quote-doc.bm-quote .grand-total dt { color: white; }
+.quote-doc.bm-quote .quotation-terms { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 28px; padding: 20px 0; border-top: 1px solid #dedfe0; border-bottom: 1px solid #dedfe0; }
+.quote-doc.bm-quote .quotation-terms p { font-size: 12px; margin-top: 8px; }
+.quote-doc.bm-quote .quotation-scope { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 32px; }
+.quote-doc.bm-quote .quotation-scope > div { break-inside: avoid; }
+.quote-doc.bm-quote .quotation-timeline > div { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 12px; }
+.quote-doc.bm-quote .quotation-signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 18px; }
+.quote-doc.bm-quote .quotation-signatures p { display: flex; gap: 10px; margin-top: 12px; font-size: 12px; }
+.quote-doc.bm-quote .quotation-signatures span { flex: 1; border-bottom: 1px solid #c7c7c7; }
+.quote-doc.bm-quote .quotation-footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 32px; padding-top: 16px; border-top: 1px solid #dedfe0; font-size: 10px; color: #707174; }
+.quote-doc.bm-quote.view-finance-only .quotation-narrative { display: none; }
+.quote-doc.bm-quote .scrollbar-none { scrollbar-width: none; }
+@media (max-width: 700px) {
+  .quote-doc.bm-quote .quotation-sheet { margin: 16px 12px 0; padding: 26px 20px; }
+  .quote-doc.bm-quote .quotation-header { flex-direction: column; gap: 20px; }
+  .quote-doc.bm-quote .quotation-reference { text-align: left; min-width: 0; }
+  .quote-doc.bm-quote .quotation-reference dl { max-width: 320px; }
+  .quote-doc.bm-quote .quotation-parties, .quote-doc.bm-quote .quotation-terms, .quote-doc.bm-quote .quotation-scope, .quote-doc.bm-quote .quotation-signatures { grid-template-columns: 1fr; gap: 22px; }
+  .quote-doc.bm-quote .quotation-items { min-width: 550px; }
+  .quote-doc.bm-quote .quotation-footer { flex-direction: column; gap: 5px; }
+}
+@page { size: A4; margin: 12mm; }
+@media print {
+  .quote-doc.bm-quote { background: white !important; padding: 0 !important; }
+  .quote-doc.bm-quote .no-print { display: none !important; }
+  .quote-doc.bm-quote .quotation-sheet { max-width: none; margin: 0; padding: 5mm 0 0; box-shadow: none; }
+  .quote-doc.bm-quote .quotation-header { gap: 20px; padding-bottom: 12px; flex-direction: row; }
+  .quote-doc.bm-quote .quotation-wordmark { font-size: 28px; margin-bottom: 4px; }
+  .quote-doc.bm-quote h1 { font-size: 24px; }
+  .quote-doc.bm-quote .quotation-header p, .quote-doc.bm-quote .quotation-reference dl > div { font-size: 9px; }
+  .quote-doc.bm-quote .quotation-reference { text-align: right; min-width: 210px; }
+  .quote-doc.bm-quote .quotation-parties { grid-template-columns: 1fr 1fr; padding: 16px 0 5px; }
+  .quote-doc.bm-quote .quotation-parties h2 { font-size: 12px; }
+  .quote-doc.bm-quote .quotation-parties p:not(.quotation-label) { font-size: 10px; }
+  .quote-doc.bm-quote .quotation-section { margin-top: 16px; }
+  .quote-doc.bm-quote .quotation-section > h2 { font-size: 13px; padding-bottom: 6px; margin-bottom: 8px; break-after: avoid; }
+  .quote-doc.bm-quote .quotation-section p, .quote-doc.bm-quote .quotation-section li { font-size: 10px; line-height: 1.5; }
+  .quote-doc.bm-quote .quotation-section h3 { font-size: 10px; }
+  .quote-doc.bm-quote .quotation-items { min-width: 0; font-size: 10px; }
+  .quote-doc.bm-quote .quotation-items th { font-size: 9px; }
+  .quote-doc.bm-quote .quotation-items td, .quote-doc.bm-quote .quotation-items th { padding: 8px; }
+  .quote-doc.bm-quote .quotation-items tr { break-inside: avoid; }
+  .quote-doc.bm-quote .quotation-table-scroll { overflow: visible; }
+  .quote-doc.bm-quote .quotation-totals { margin-top: 10px; break-inside: avoid; }
+  .quote-doc.bm-quote .quotation-totals dl > div { font-size: 10px; padding: 5px 10px; }
+  .quote-doc.bm-quote .quotation-totals .grand-total { font-size: 14px; padding: 10px; }
+  .quote-doc.bm-quote .quotation-terms { grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 16px; padding: 12px 0; break-inside: avoid; }
+  .quote-doc.bm-quote .quotation-terms p { margin-top: 5px; }
+  .quote-doc.bm-quote .quotation-scope { grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+  .quote-doc.bm-quote .quotation-signatures { grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 12px; }
+  .quote-doc.bm-quote #acceptance { break-inside: avoid; }
+  .quote-doc.bm-quote .quotation-signatures p { margin-top: 9px; }
+  .quote-doc.bm-quote .quotation-footer { flex-direction: row; margin-top: 18px; padding-top: 10px; font-size: 8px; }
+  .quote-doc.bm-quote .quotation-timeline > div { font-size: 10px; padding: 6px 0; }
+  .quote-doc.bm-quote.print-finance-only .quotation-narrative, .quote-doc.bm-quote[data-print-mode="finance"] .quotation-narrative { display: none !important; }
+  .quote-doc.bm-quote.print-full-doc .quotation-narrative { display: block !important; }
+}
+
+/* Document controls: view selection stays visible beside the print action. */
+.quote-doc.bm-quote .quote-toolbar { background: #fbfaf8f5; border-bottom: 1px solid #dcdcdc; backdrop-filter: blur(16px); }
+.quote-doc.bm-quote .quote-toolbar-main { max-width: 1080px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 24px 12px; }
+.quote-doc.bm-quote .quote-toolbar-title { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 750; flex-shrink: 0; }
+.quote-doc.bm-quote .quote-toolbar-title small { display: block; margin-top: 3px; font-size: 11px; color: #777; font-weight: 450; }
+.quote-doc.bm-quote .quote-toolbar-icon { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #dedbd7; border-radius: 10px; background: white; color: #A40B3A; }
+.quote-doc.bm-quote .quote-toolbar-actions { display: flex; align-items: center; gap: 16px; }
+.quote-doc.bm-quote .quote-view-switch { display: flex; gap: 3px; padding: 4px; border: 1px solid #dedbd7; background: #efeeeb; border-radius: 9px; }
+.quote-doc.bm-quote .quote-view-switch button { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 12px; border-radius: 6px; color: #646466; font-size: 12px; font-weight: 650; white-space: nowrap; }
+.quote-doc.bm-quote .quote-view-switch button[aria-pressed="true"] { background: white; color: #124067; box-shadow: 0 1px 4px #00000014; }
+.quote-doc.bm-quote .quote-view-switch button:hover { color: #124067; }
+.quote-doc.bm-quote .quote-print-button { display: flex; align-items: center; justify-content: center; gap: 8px; background: #A40B3A; color: white; border-radius: 8px; min-height: 44px; padding: 0 16px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.quote-doc.bm-quote .quote-print-button:hover { background: #880A30; }
+.quote-doc.bm-quote .quote-print-button:disabled { opacity: .65; cursor: wait; }
+.quote-doc.bm-quote .quote-toolbar :is(a, button):focus-visible { outline: 2px solid #A40B3A; outline-offset: 3px; }
+.quote-doc.bm-quote .quote-toolbar-sections { max-width: 1080px; margin: auto; padding: 0 24px; display: flex; align-items: center; gap: 18px; }
+.quote-doc.bm-quote .quote-jump-label { font-size: 10px; color: #898989; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; }
+.quote-doc.bm-quote .quote-section-links { position: relative; display: flex; overflow-x: auto; gap: 22px; min-width: 0; }
+.quote-doc.bm-quote .quote-section-links a { display: flex; align-items: center; min-height: 44px; border-bottom: 2px solid transparent; white-space: nowrap; font-size: 11px; color: #777; font-weight: 550; }
+.quote-doc.bm-quote .quote-section-links a:hover { color: #124067; }
+.quote-doc.bm-quote .quote-section-links a[aria-current="location"] { border-color: #A40B3A; color: #880A30; font-weight: 700; }
+@media (max-width: 760px) {
+  .quote-doc.bm-quote .quote-toolbar-main { flex-wrap: wrap; gap: 12px; padding: 12px 16px 8px; }
+  .quote-doc.bm-quote .quote-toolbar-title { font-size: 13px; }
+  .quote-doc.bm-quote .quote-toolbar-title small { font-size: 10px; }
+  .quote-doc.bm-quote .quote-toolbar-icon { width: 34px; height: 34px; }
+  .quote-doc.bm-quote .quote-toolbar-actions { display: contents; }
+  .quote-doc.bm-quote .quote-print-button { margin-left: auto; padding: 0 10px; font-size: 11px; }
+  .quote-doc.bm-quote .quote-view-switch { order: 3; width: 100%; }
+  .quote-doc.bm-quote .quote-view-switch button { flex: 1; min-height: 40px; }
+  .quote-doc.bm-quote .quote-toolbar-sections { padding: 0 16px; gap: 12px; }
+  .quote-doc.bm-quote .quote-jump-label { display: none; }
+  .quote-doc.bm-quote .quote-section-links { gap: 20px; }
+  .quote-doc.bm-quote .quotation-section { scroll-margin-top: 250px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quote-doc.bm-quote { scroll-behavior: auto; }
+}
+
+/* Phone layout: show every line item's figures without sideways scrolling. */
+@media screen and (max-width: 700px) {
+  .quote-doc.bm-quote .quotation-sheet { padding: 24px 16px; }
+  .quote-doc.bm-quote .quotation-header > div,
+  .quote-doc.bm-quote .quotation-parties > div,
+  .quote-doc.bm-quote .quotation-terms > div,
+  .quote-doc.bm-quote .quotation-signatures > div { min-width: 0; overflow-wrap: anywhere; }
+  .quote-doc.bm-quote .quotation-header p,
+  .quote-doc.bm-quote .quotation-parties p:not(.quotation-label),
+  .quote-doc.bm-quote .quotation-section p,
+  .quote-doc.bm-quote .quotation-section li { font-size: 14px; }
+  .quote-doc.bm-quote .quotation-section h3 { font-size: 14px; }
+  .quote-doc.bm-quote .quotation-reference dl > div { flex-wrap: wrap; gap: 0 12px; font-size: 13px; padding: 3px 0; }
+  .quote-doc.bm-quote .quotation-table-scroll { overflow: visible; }
+  .quote-doc.bm-quote .quotation-items { min-width: 0; }
+  .quote-doc.bm-quote .quotation-items thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .quote-doc.bm-quote .quotation-items tbody { display: block; }
+  .quote-doc.bm-quote .quotation-items tr { display: grid; grid-template-columns: .5fr 1fr 1fr; border: 1px solid #e3e3e3; border-radius: 8px; margin-bottom: 12px; padding: 14px 12px; gap: 12px 8px; }
+  .quote-doc.bm-quote .quotation-items td { display: block; padding: 0; border: 0; font-size: 13px; }
+  .quote-doc.bm-quote .quotation-items td:first-child { grid-column: 1 / -1; font-size: 14px; line-height: 1.5; font-weight: 650; }
+  .quote-doc.bm-quote .quotation-items td:not(:first-child) { text-align: left; }
+  .quote-doc.bm-quote .quotation-items td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: #747474; font-size: 10px; font-weight: 450; }
+  .quote-doc.bm-quote .quotation-items td:first-child::before { content: none; }
+  .quote-doc.bm-quote .quotation-items td:last-child { text-align: right; font-weight: 750; }
+  .quote-doc.bm-quote .quotation-totals dl { width: 100%; }
+  .quote-doc.bm-quote .quotation-totals dl > div { gap: 10px; padding: 9px 10px; font-size: 13px; }
+  .quote-doc.bm-quote .quotation-totals .grand-total { flex-wrap: wrap; font-size: 17px; }
+  .quote-doc.bm-quote .quotation-timeline > div { grid-template-columns: 1fr; gap: 4px; font-size: 14px; }
+  .quote-doc.bm-quote .quotation-signatures p { font-size: 14px; min-height: 28px; }
+  .quote-doc.bm-quote .quotation-footer { overflow-wrap: anywhere; line-height: 1.6; }
+}
+@media screen and (max-width: 760px) {
+  .quote-doc.bm-quote .quote-toolbar-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 10px 12px 8px; }
+  .quote-doc.bm-quote .quote-toolbar-title { min-width: 0; gap: 8px; min-height: 44px; }
+  .quote-doc.bm-quote .quote-toolbar-title small { display: none; }
+  .quote-doc.bm-quote .quote-toolbar-icon { flex-shrink: 0; }
+  .quote-doc.bm-quote .quote-view-switch { grid-column: 1 / -1; grid-row: 2; width: auto; }
+  .quote-doc.bm-quote .quote-view-switch button { min-height: 44px; padding: 0 8px; font-size: 12px; }
+  .quote-doc.bm-quote .quote-print-button { grid-column: 2; grid-row: 1; min-height: 44px; font-size: 11px; gap: 6px; }
+  .quote-doc.bm-quote .quote-toolbar-sections { padding: 0 12px; }
+  .quote-doc.bm-quote .quote-section-links { width: 100%; overscroll-behavior-x: contain; scroll-padding-inline: 8px; }
+  .quote-doc.bm-quote .quote-section-links a { min-height: 44px; font-size: 12px; }
+}
+@media screen and (max-width: 350px) {
+  .quote-doc.bm-quote .quote-toolbar-icon { display: none; }
+  .quote-doc.bm-quote .quotation-sheet { margin-inline: 8px; padding-inline: 12px; }
+}
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .quote-doc.bm-quote .quote-toolbar { position: relative; }
+  .quote-doc.bm-quote .quotation-section { scroll-margin-top: 16px; }
+}
+
+/* Quotation switcher: each quotation is its own page, so each prints / saves as its own PDF. */
+.quote-doc.bm-quote .quote-doc.bm-quote-switch { max-width: 1080px; margin: auto; display: flex; align-items: center; gap: 18px; padding: 10px 24px 0; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs { display: flex; gap: 8px; overflow-x: auto; min-width: 0; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 6px 14px; border: 1px solid #dedbd7; border-radius: 8px; background: white; white-space: nowrap; color: #646466; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a strong { font-size: 12px; font-weight: 700; color: #124067; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a span { font-size: 10px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a:hover { border-color: #c9c5bf; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a[aria-current="page"] { border-color: #A40B3A; background: #FBF0F3; box-shadow: inset 0 -2px 0 #A40B3A; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a[aria-current="page"] strong { color: #880A30; }
+.quote-doc.bm-quote .quote-doc.bm-quote-tabs a:focus-visible { outline: 2px solid #A40B3A; outline-offset: 3px; }
+@media screen and (max-width: 760px) {
+  .quote-doc.bm-quote .quote-doc.bm-quote-switch { padding: 8px 12px 0; }
+  .quote-doc.bm-quote .quote-doc.bm-quote-switch .quote-jump-label { display: none; }
+  .quote-doc.bm-quote .quote-doc.bm-quote-tabs { width: 100%; }
+  .quote-doc.bm-quote .quote-doc.bm-quote-tabs a { flex: 1; min-width: 0; padding: 5px 10px; }
+  .quote-doc.bm-quote .quote-doc.bm-quote-tabs a span { overflow: hidden; text-overflow: ellipsis; }
+}
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .quote-doc.bm-quote .quotation-section { scroll-margin-top: 16px; }
+}
